@@ -1,8 +1,10 @@
 // news-image-20261129 — "The World in One Image: Sunday 29 November 2026".
 // A one-page newspaper front page summing up the day's world news:
-// lead story Spain votes in a snap election, plus Netanyahu's unity bid,
-// the Duterte ICC trial, Pakistan troops to Saudi Arabia, the Los Angeles
-// quake, measles deaths at a historic low, and an "also today" strip.
+// lead story Spain votes in a snap election (PP and far-right Vox win an
+// absolute majority; Sánchez concedes), plus the collapse of Israel's unity
+// talks, a second night of record drone barrages over Ukraine, Pakistan
+// sending troops to Saudi Arabia, Taiwan's ruling party doubling its local
+// wins, Italy winning a fourth straight Davis Cup, and an "also today" strip.
 // The image is drawn at build time and shipped in this repository as
 // entry.png; this program only checks it against the competition gate and
 // copies it, byte for byte, to the output directory, so both graded runs
